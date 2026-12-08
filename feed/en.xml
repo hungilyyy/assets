@@ -5,7 +5,16 @@
 <link>https://hourwise.blogspot.com/</link>
 <description>Practical guides on working faster with everyday tools.</description>
 <language>en-US</language>
-<lastBuildDate>Mon, 07 Dec 2026 00:14:28 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:52:53 +0000</lastBuildDate>
+<item>
+<title>IMPORTRANGE Shows #REF! in a Sheet You Shared With a Client? The 4 Causes and the Fix for Each</title>
+<link>https://hourwise.blogspot.com/2026/12/importrange-shows-ref-in-sheet-you.html</link>
+<guid isPermaLink="true">https://hourwise.blogspot.com/2026/12/importrange-shows-ref-in-sheet-you.html</guid>
+<description>IMPORTRANGE ref error in a shared Google Sheet? Spot which of 4 causes broke your client's view and fix it without sharing your source file.</description>
+<pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+<media:content url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@49688feb5c2e33a5c9418ea93326494a961caf5f/pins/en/importrange-ref-error-shared-google-sheet-fix.png" medium="image" type="image/png" width="1000" height="1500"/>
+<enclosure url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@49688feb5c2e33a5c9418ea93326494a961caf5f/pins/en/importrange-ref-error-shared-google-sheet-fix.png" length="88976" type="image/png"/>
+</item>
 <item>
 <title>Gemini Says It Can't Find Your Google Drive File? Why @Drive Misses It and How to Word the Request…</title>
 <link>https://hourwise.blogspot.com/2026/12/gemini-says-it-cant-find-your-google.html</link>
