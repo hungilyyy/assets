@@ -5,7 +5,16 @@
 <link>https://hourwise.blogspot.com/</link>
 <description>Practical guides on working faster with everyday tools.</description>
 <language>en-US</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:39:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:49:28 +0000</lastBuildDate>
+<item>
+<title>Zapier Error Handling When the AI Step Fails: Stop a Bad AI Reply From Reaching Your Sheet or Slack</title>
+<link>https://hourwise.blogspot.com/2026/12/zapier-error-handling-when-ai-step.html</link>
+<guid isPermaLink="true">https://hourwise.blogspot.com/2026/12/zapier-error-handling-when-ai-step.html</guid>
+<description>Zapier error handling when the AI step fails: catch soft failures with a ZAP_SKIP prompt and a Filter so bad AI replies never hit your Sheet or Slack.</description>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<media:content url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@0f0796c0ae821af91eed968a88c9368e26c72b0c/pins/en/zapier-error-handling-when-the-ai-step-fails.png" medium="image" type="image/png" width="1000" height="1500"/>
+<enclosure url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@0f0796c0ae821af91eed968a88c9368e26c72b0c/pins/en/zapier-error-handling-when-the-ai-step-fails.png" length="91730" type="image/png"/>
+</item>
 <item>
 <title>IMPORTRANGE Shows #REF! in a Sheet You Shared With a Client? The 4 Causes and the Fix for Each</title>
 <link>https://hourwise.blogspot.com/2026/12/importrange-shows-ref-in-sheet-you.html</link>
