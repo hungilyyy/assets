@@ -5,7 +5,16 @@
 <link>https://hourwise.blogspot.com/</link>
 <description>Practical guides on working faster with everyday tools.</description>
 <language>en-US</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:17:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:29:12 +0000</lastBuildDate>
+<item>
+<title>Google Sheets Dates Won't Sort After You Paste a Bank or Client CSV? Why Half Your Dates Are Text…</title>
+<link>https://hourwise.blogspot.com/2026/12/google-sheets-dates-wont-sort-after-you.html</link>
+<guid isPermaLink="true">https://hourwise.blogspot.com/2026/12/google-sheets-dates-wont-sort-after-you.html</guid>
+<description>Google Sheets dates not sorting correctly after importing CSV? Spot text dates, catch day/month swaps, convert them with a locale-proof ChatGPT formula.</description>
+<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+<media:content url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@3c78c612ea4a20aa1a730fcc9b447e0b7f63f10c/pins/en/google-sheets-dates-not-sorting-after-csv-import-chatgpt-formula-fix.png" medium="image" type="image/png" width="1000" height="1500"/>
+<enclosure url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@3c78c612ea4a20aa1a730fcc9b447e0b7f63f10c/pins/en/google-sheets-dates-not-sorting-after-csv-import-chatgpt-formula-fix.png" length="117621" type="image/png"/>
+</item>
 <item>
 <title>Zapier Error Handling When the AI Step Fails: Stop a Bad AI Reply From Reaching Your Sheet or Slack</title>
 <link>https://hourwise.blogspot.com/2026/12/zapier-error-handling-when-ai-step.html</link>
