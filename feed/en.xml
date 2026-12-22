@@ -5,7 +5,16 @@
 <link>https://hourwise.blogspot.com/</link>
 <description>Practical guides on working faster with everyday tools.</description>
 <language>en-US</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:45:27 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:11:55 +0000</lastBuildDate>
+<item>
+<title>Google Sheets QUERY Leaves Some Cells Blank? The Mixed-Data Rule That Hides Text Like 'INV-102'…</title>
+<link>https://hourwise.blogspot.com/2026/12/google-sheets-query-leaves-some-cells.html</link>
+<guid isPermaLink="true">https://hourwise.blogspot.com/2026/12/google-sheets-query-leaves-some-cells.html</guid>
+<description>Google Sheets QUERY function returns blank for some values? Mixed data types are the cause. Check in 10 seconds and fix it 3 ways.</description>
+<pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+<media:content url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@e1d22347e440b8bddaa5c33de0cf75ba0aa15f70/pins/en/google-sheets-query-returns-blank-for-some-cells-mixed-data.png" medium="image" type="image/png" width="1000" height="1500"/>
+<enclosure url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@e1d22347e440b8bddaa5c33de0cf75ba0aa15f70/pins/en/google-sheets-query-returns-blank-for-some-cells-mixed-data.png" length="103986" type="image/png"/>
+</item>
 <item>
 <title>ChatGPT Still Uses Em Dashes After You Told It Not To? Why the Rule Fades and the Lookalikes It…</title>
 <link>https://hourwise.blogspot.com/2026/12/chatgpt-still-uses-em-dashes-after-you.html</link>
