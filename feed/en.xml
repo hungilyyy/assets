@@ -5,7 +5,16 @@
 <link>https://hourwise.blogspot.com/</link>
 <description>Practical guides on working faster with everyday tools.</description>
 <language>en-US</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:46:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:31:50 +0000</lastBuildDate>
+<item>
+<title>How to Translate an SRT File With ChatGPT Without Breaking the Timestamps (and Why Your Subtitles…</title>
+<link>https://hourwise.blogspot.com/2027/01/how-to-translate-srt-file-with-chatgpt.html</link>
+<guid isPermaLink="true">https://hourwise.blogspot.com/2027/01/how-to-translate-srt-file-with-chatgpt.html</guid>
+<description>How to translate SRT file with ChatGPT without losing timestamps: split the text out in Sheets, send 50 cues at a time, and fix subtitle drift.</description>
+<pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+<media:content url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@440d5d74d39e16dca37322af16fb827e26dcd58d/pins/en/translate-srt-file-with-chatgpt-without-breaking-timestamps.png" medium="image" type="image/png" width="1000" height="1500"/>
+<enclosure url="https://cdn.jsdelivr.net/gh/hungilyyy/assets@440d5d74d39e16dca37322af16fb827e26dcd58d/pins/en/translate-srt-file-with-chatgpt-without-breaking-timestamps.png" length="102890" type="image/png"/>
+</item>
 <item>
 <title>Create Google Calendar Events From Client Emails Automatically With Zapier (and Stop the AI Step…</title>
 <link>https://hourwise.blogspot.com/2026/12/create-google-calendar-events-from.html</link>
